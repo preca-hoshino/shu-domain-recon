@@ -1,6 +1,6 @@
 **子域名探测分析**
 
-域名数量：200/491
+域名数量：189/396
 
 | 状态 | 域名 / URL | 标题 | 技术栈 | IP |
 | :---: | :--- | :--- | :--- | :--- |
@@ -23,7 +23,7 @@
 | 200 | 🔒 [byxk.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiI2dGF4NjQ0dDdpcFBQaUI2SzJ2V2lLUEs5NktLVTlsdiIsImNsaWVudE5hbWUiOiLmnKznoJTpgInor77ns7vnu58iLCJzY29wZSI6Imp3IiwicmVkaXJlY3RVcmkiOiJodHRwOi8vYnl4ay5zaHUuZWR1LmNuL3Nzby9zaHVsb2dpbiIsInN0YXRlIjoiIn0=) | 上海大学统一身份认证 | nginx | 202.120.114.183 |
 | 200 | 🔒 [cast.shu.edu.cn](https://cast.shu.edu.cn) | 上海大学先进凝固技术中心 | - | 202.120.114.98 |
 | 200 | [cce.shu.edu.cn](https://cce.shu.edu.cn) | 上海大学继续教育学院 | Vue.js | 202.120.114.98 |
-| 200 | [cfd.shu.edu.cn](https://cfd.shu.edu.cn) | 上海大学教师教学发展中心 | Vue.js | 202.120.114.98 |
+| 200 | [cfd.shu.edu.cn](https://cfd.shu.edu.cn) | 上海大学教师教学发展中心 | Vue.js | - |
 | 200 | [chem.shu.edu.cn](https://chem.shu.edu.cn) | 上海大学理学院化学系 | Vue.js | 202.120.114.98 |
 | 200 | [chemlab.shu.edu.cn](https://chemlab.shu.edu.cn) | 上海大学化学教学实验中心 | - | 202.120.114.98 |
 | 200 | [cie.shu.edu.cn](https://cie.shu.edu.cn) | 上海大学国际教育学院 | - | 202.120.114.98 |
@@ -51,7 +51,7 @@
 | 200 | [gczx.shu.edu.cn](https://gczx.shu.edu.cn) | 上海大学工程技术训练中心 | - | 202.120.114.98 |
 | 200 | [gh.shu.edu.cn](https://gh.shu.edu.cn) | 上海大学工会 | - | 202.120.114.98 |
 | 200 | 🔒 [ghxt.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiI2T2kwcWprbU9aQlMxUUxKbklvbUpsejYiLCJjbGllbnROYW1lIjoi5bel5Lya57O757ufIiwic2NvcGUiOiIxIiwicmVkaXJlY3RVcmkiOiJodHRwczovL2doeHQuc2h1LmVkdS5jbi9Mb2dpblNTTy5hc3B4Iiwic3RhdGUiOiIifQ==) | 上海大学统一身份认证 | nginx | 202.120.117.29 |
-| 200 | [giving.shu.edu.cn](https://giving.shu.edu.cn/index.action?1796441004081) | 上海大学教育发展基金会 | Vue.js | 202.120.114.97 |
+| 200 | [giving.shu.edu.cn](https://giving.shu.edu.cn/index.action?1796525976118) | 上海大学教育发展基金会 | Vue.js | 202.120.114.97 |
 | 200 | [global.shu.edu.cn](https://global.shu.edu.cn) | 上海大学国际部中文网站 | Vue.js | 202.120.114.98 |
 | 200 | [gs.shu.edu.cn](https://gs.shu.edu.cn) | 上海大学研究生院 | - | 202.120.114.98 |
 | 200 | [gzc.shu.edu.cn](https://gzc.shu.edu.cn) | 上海大学国有资产管理办公室 | - | 202.120.114.98 |
@@ -81,24 +81,25 @@
 | 200 | [ladcc.shu.edu.cn](https://ladcc.shu.edu.cn) | 上海大学云+大文科实验教学示范中心 | - | 202.120.114.98 |
 | 200 | [learning.shu.edu.cn](https://learning.shu.edu.cn/portal) | 上海大学本科生院网络教学平台 | - | 140.210.69.130 |
 | 200 | [lib.shu.edu.cn](https://lib.shu.edu.cn) | 上海大学图书馆 | - | 202.120.114.98 |
-| 404 | [live.shu.edu.cn](http://live.shu.edu.cn) | 非法域名 | - | 202.120.117.70 |
+| 404 | [live.shu.edu.cn](https://live.shu.edu.cn) | 非法域名 | - | 202.120.117.70 |
 | 200 | [mae.shu.edu.cn](https://mae.shu.edu.cn) | 上海大学机电工程机械自动化工程系 | - | 202.120.114.98 |
 | 200 | [mat.shu.edu.cn](https://mat.shu.edu.cn) | 上海大学材料科学与工程学院 | - | 202.120.114.98 |
 | 200 | [math.shu.edu.cn](https://math.shu.edu.cn) | 上海大学理学院数学系中文主页 | - | 202.120.114.98 |
 | 200 | [mbio.shu.edu.cn](https://mbio.shu.edu.cn) | 上海大学材料生物学研究所 | Vue.js | 202.120.114.98 |
 | 200 | [mec.shu.edu.cn](https://mec.shu.edu.cn) | 上海大学微电子研究与开发中心 | - | 202.120.114.98 |
 | 200 | [metc.shu.edu.cn](https://metc.shu.edu.cn) | 上海大学现代教育技术中心 | - | 202.120.114.98 |
-| 200 | [moa.shu.edu.cn](http://moa.shu.edu.cn/manage/dept/user/login/show) | 管理员登录 | - | 140.210.72.162 |
+| 200 | [moa.shu.edu.cn](http://moa.shu.edu.cn/manage/dept/user/login/show) | 管理员登录 | - | 140.210.72.160 |
 | 200 | [museum.shu.edu.cn](https://museum.shu.edu.cn) | 上海大学博物馆 | - | 202.120.114.98 |
 | 200 | [nano.shu.edu.cn](https://nano.shu.edu.cn) | 上海大学纳米科学与技术研究中心网站 | - | 202.120.114.98 |
 | 200 | [newits.shu.edu.cn](https://newits.shu.edu.cn) | 上海大学信息化工作办公室 | Vue.js | 202.120.114.98 |
 | 200 | 🔒 [newmail.shu.edu.cn](https://oauth.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiI3Uk44b0NOdTAyU1I2OU4wNjU5MHZQdUQwUVpaOWZuMyIsImNsaWVudE5hbWUiOiLpgq7ku7bns7vnu58iLCJzY29wZSI6IjEiLCJyZWRpcmVjdFVyaSI6Imh0dHBzOi8vbmV3bWFpbC5zaHUuZWR1LmNuL2ludGVncmF0aW9uL3Nzby9vYXV0aDIiLCJzdGF0ZSI6IiJ9) | 上海大学统一身份认证 | nginx | 202.120.126.66 |
+| 200 | [news.shu.edu.cn](https://news.shu.edu.cn) | 上海大学新闻网 | - | 202.120.114.98 |
 | 200 | 🔒 [newsso.shu.edu.cn](https://newsso.shu.edu.cn) | 上海大学统一身份认证 | nginx | 202.120.114.117 |
 | 200 | 🔒 [oauth.shu.edu.cn](https://oauth.shu.edu.cn) | 上海大学统一身份认证 | nginx | 202.120.114.117 |
-| 200 | [office.shu.edu.cn](https://www.cxlowcode.com) | 首页 | - | 140.210.72.166 |
+| 200 | [office.shu.edu.cn](https://www.cxlowcode.com) | 首页 | - | 140.210.72.162 |
 | 200 | [oiqa.shu.edu.cn](https://oiqa.shu.edu.cn) | 上海大学教学评估处 | Vue.js | 202.120.114.98 |
 | 200 | [physics.shu.edu.cn](https://physics.shu.edu.cn) | 上海大学理学院物理系 | Vue.js | 202.120.114.98 |
-| 200 | 🔒 [pim.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJSVlYxbVpqbW54a3BZWVU4OUNpMXN0cHAiLCJjbGllbnROYW1lIjoiUElN5rWB56iL566h55CG57O757ufIiwic2NvcGUiOiIiLCJyZWRpcmVjdFVyaSI6Imh0dHBzOi8vcGltLnNodS5lZHUuY24vc3NvL2xvZ2luP3JlZGlyZWN0X3VyaT1odHRwcyUzQSUyRiUyRnBpbS5zaHUuZWR1LmNuJTJGc3NvJTJGb2F1dGgyJTJGYXV0aG9yaXplJTNGc2NvcGUlM0RvcGVuaWQlMjZyZXNwb25zZV90eXBlJTNEY29kZSUyNnJlZGlyZWN0X3VyaSUzRGh0dHBzJTI1M0ElMjUyRiUyNTJGcGltLnNodS5lZHUuY24lMjUyRmluZm9wbHVzJTI1MkZsb2dpbiUyNTNGcmV0VXJsJTI1M0RodHRwcyUyNTI1M0ElMjUyNTJGJTI1MjUyRnBpbS5zaHUuZWR1LmNuJTI1MjUyRmluZm9wbHVzJTI1MjUyRm9hdXRoMiUyNTI1MkZhdXRob3JpemUlMjUyNTNGeF9yZWRpcmVjdGVkJTI1MjUzRHRydWUlMjUyNTI2c2NvcGUlMjUyNTNEcHJvZmlsZSUyNTI1MkJwcm9maWxlX2VkaXQlMjUyNTJCYXBwJTI1MjUyQnRhc2slMjUyNTJCdGFza19lZGl0JTI1MjUyQnByb2Nlc3MlMjUyNTJCcHJvY2Vzc19lZGl0JTI1MjUyQnN1Ym1pdCUyNTI1MkJ0cmlwbGVfZWRpdCUyNTI1MkJ0cmlwbGUlMjUyNTJCc3RhdHMlMjUyNTJCc3lzX3Byb2ZpbGUlMjUyNTJCc3lzX2VudGVycHJpc2UlMjUyNTJCc3lzX3RyaXBsZSUyNTI1MkJzeXNfc3RhdHMlMjUyNTJCc3lzX2VudHJ1c3QlMjUyNTJCc3lzX2VudHJ1c3RfZWRpdCUyNTI1MkJzeXNfYXBwJTI1MjUyNnJlc3BvbnNlX3R5cGUlMjUyNTNEY29kZSUyNTI1MjZyZWRpcmVjdF91cmklMjUyNTNEaHR0cHMlMjUyNTI1M0ElMjUyNTI1MkYlMjUyNTI1MkZwaW0uc2h1LmVkdS5jbiUyNTI1MjUyRnRhc2tjZW50ZXIlMjUyNTI1MkZ3YWxsJTI1MjUyNTJGZW5kcG9pbnQlMjUyNTI1M0ZyZXRVcmwlMjUyNTI1M0RodHRwcyUyNTI1MjUyNTNBJTI1MjUyNTI1MkYlMjUyNTI1MjUyRnBpbS5zaHUuZWR1LmNuJTI1MjUyNTI1MkZ0YXNrY2VudGVyJTI1MjUyNTI1MkZ3b3JrZmxvdyUyNTI1MjUyNTJGaW5kZXglMjUyNTI2Y2xpZW50X2lkJTI1MjUzRDE2NDBlMmU0LWYyMTMtMTFlMy04MTVkLWZhMTYzZTkyMTViYiUyNnN0YXRlJTNEYmQxNDFkJTI2Y2xpZW50X2lkJTNEb0tadHhQaURPV1loSWw1MFVOWVMiLCJzdGF0ZSI6IiJ9) | 上海大学统一身份认证 | nginx | 202.120.114.132 |
+| 200 | 🔒 [pim.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJSVlYxbVpqbW54a3BZWVU4OUNpMXN0cHAiLCJjbGllbnROYW1lIjoiUElN5rWB56iL566h55CG57O757ufIiwic2NvcGUiOiIiLCJyZWRpcmVjdFVyaSI6Imh0dHBzOi8vcGltLnNodS5lZHUuY24vc3NvL2xvZ2luP3JlZGlyZWN0X3VyaT1odHRwcyUzQSUyRiUyRnBpbS5zaHUuZWR1LmNuJTJGc3NvJTJGb2F1dGgyJTJGYXV0aG9yaXplJTNGc2NvcGUlM0RvcGVuaWQlMjZyZXNwb25zZV90eXBlJTNEY29kZSUyNnJlZGlyZWN0X3VyaSUzRGh0dHBzJTI1M0ElMjUyRiUyNTJGcGltLnNodS5lZHUuY24lMjUyRmluZm9wbHVzJTI1MkZsb2dpbiUyNTNGcmV0VXJsJTI1M0RodHRwcyUyNTI1M0ElMjUyNTJGJTI1MjUyRnBpbS5zaHUuZWR1LmNuJTI1MjUyRmluZm9wbHVzJTI1MjUyRm9hdXRoMiUyNTI1MkZhdXRob3JpemUlMjUyNTNGeF9yZWRpcmVjdGVkJTI1MjUzRHRydWUlMjUyNTI2c2NvcGUlMjUyNTNEcHJvZmlsZSUyNTI1MkJwcm9maWxlX2VkaXQlMjUyNTJCYXBwJTI1MjUyQnRhc2slMjUyNTJCdGFza19lZGl0JTI1MjUyQnByb2Nlc3MlMjUyNTJCcHJvY2Vzc19lZGl0JTI1MjUyQnN1Ym1pdCUyNTI1MkJ0cmlwbGVfZWRpdCUyNTI1MkJ0cmlwbGUlMjUyNTJCc3RhdHMlMjUyNTJCc3lzX3Byb2ZpbGUlMjUyNTJCc3lzX2VudGVycHJpc2UlMjUyNTJCc3lzX3RyaXBsZSUyNTI1MkJzeXNfc3RhdHMlMjUyNTJCc3lzX2VudHJ1c3QlMjUyNTJCc3lzX2VudHJ1c3RfZWRpdCUyNTI1MkJzeXNfYXBwJTI1MjUyNnJlc3BvbnNlX3R5cGUlMjUyNTNEY29kZSUyNTI1MjZyZWRpcmVjdF91cmklMjUyNTNEaHR0cHMlMjUyNTI1M0ElMjUyNTI1MkYlMjUyNTI1MkZwaW0uc2h1LmVkdS5jbiUyNTI1MjUyRnRhc2tjZW50ZXIlMjUyNTI1MkZ3YWxsJTI1MjUyNTJGZW5kcG9pbnQlMjUyNTI1M0ZyZXRVcmwlMjUyNTI1M0RodHRwcyUyNTI1MjUyNTNBJTI1MjUyNTI1MkYlMjUyNTI1MjUyRnBpbS5zaHUuZWR1LmNuJTI1MjUyNTI1MkZ0YXNrY2VudGVyJTI1MjUyNTI1MkZ3b3JrZmxvdyUyNTI1MjUyNTJGaW5kZXglMjUyNTI2Y2xpZW50X2lkJTI1MjUzRDE2NDBlMmU0LWYyMTMtMTFlMy04MTVkLWZhMTYzZTkyMTViYiUyNnN0YXRlJTNEZDQ2NmE3JTI2Y2xpZW50X2lkJTNEb0tadHhQaURPV1loSWw1MFVOWVMiLCJzdGF0ZSI6IiJ9) | 上海大学统一身份认证 | nginx | 202.120.114.132 |
 | 500 | [portal.shu.edu.cn](https://portal.shu.edu.cn/index.html) | 系统异常 | wisedu | 202.120.114.161 |
 | 200 | [rwskc.shu.edu.cn](https://rwskc.shu.edu.cn) | 上海大学人文社会科学处 | - | 202.120.114.98 |
 | 200 | [safa.shu.edu.cn](https://safa.shu.edu.cn) | 上海大学上海美术学院 | Vue.js | 202.120.114.98 |
@@ -121,18 +122,19 @@
 | 200 | [sklass.shu.edu.cn](https://sklass.shu.edu.cn) | 上海大学先进特殊钢全国重点实验室 | - | 202.120.114.98 |
 | 200 | 🔒 [smis.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJGQlU4akJGTWN0U2lNOUoxc3hhRTlTZkEiLCJjbGllbnROYW1lIjoi5a2m5bel57O757ufIiwic2NvcGUiOiIxIiwicmVkaXJlY3RVcmkiOiJodHRwczovL3NtaXMuc2h1LmVkdS5jbi9Mb2dpblNTTy5hc3B4Iiwic3RhdGUiOiIifQ==) | 上海大学统一身份认证 | nginx | 202.120.117.22 |
 | 200 | [sociology.shu.edu.cn](https://sociology.shu.edu.cn) | 上海大学社会学院 | Vue.js | 202.120.114.98 |
+| 200 | [speedtest4.cc.shu.edu.cn](https://speedtest4.cc.shu.edu.cn) | 上海大学-现教中心-测速站 | nginx | 202.120.119.170 |
 | 200 | [suns.shu.edu.cn](https://suns.shu.edu.cn) | 上海大学数据科学与都市研究中心 | Vue.js | 202.120.114.98 |
 | 200 | [sustp.shu.edu.cn](https://sustp.shu.edu.cn) | 上海大学科技园区 | Vue.js | 202.120.114.98 |
-| 200 | [sz.shu.edu.cn](https://sz.shu.edu.cn) | 访问受限 | - | 202.120.117.70 |
-| 200 | 🔒 [task.shu.edu.cn](http://passport2.shu.edu.cn/login?fid=&newversion=true&refer=http%3A%2F%2Ftask.shu.edu.cn%2Ferror) | 用户登录 | - | 45.113.20.56 |
+| 200 | 🔒 [task.shu.edu.cn](https://passport2.shu.edu.cn/login?fid=&newversion=true&refer=https%3A%2F%2Ftask.shu.edu.cn%2Ferror) | 用户登录 | - | 45.113.20.60 |
 | 200 | [vpn.shu.edu.cn](https://vpn.shu.edu.cn) | 上海大学VPN使用说明 | - | 202.120.114.98 |
 | 200 | [wmzx.sdfz.shu.edu.cn](https://wmzx.sdfz.shu.edu.cn) | 上大附中文明在线 | - | 202.120.114.98 |
 | 200 | [wmzx.shu.edu.cn](https://wmzx.shu.edu.cn) | 上海大学文明校园创建 | - | 202.120.114.98 |
+| 200 | [www.cc.shu.edu.cn](https://metc.shu.edu.cn/) | 上海大学现代教育技术中心 | - | 202.120.119.170 |
+| 200 | [www.elearning.shu.edu.cn](https://learning.shu.edu.cn/portal) | 上海大学本科生院网络教学平台 | - | 140.210.69.132 |
 | 200 | 🔒 [www.icce.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJqWDlXc1VTbDFWTkJyNkNNX0t4S3QzWkEwVmtqX1pEbiIsImNsaWVudE5hbWUiOiLnu6fnu63mlZnogrLlrabpmaLmlZnliqHns7vnu58iLCJzY29wZSI6IiIsInJlZGlyZWN0VXJpIjoiaHR0cHM6Ly93d3cuaWNjZS5zaHUuZWR1LmNuL3Bhc3Nwb3J0L3JldHVybiIsInN0YXRlIjoiIn0=) | 上海大学统一身份认证 | nginx | 202.120.115.208 |
 | 200 | [www.jpsu.shu.edu.cn](https://www.jpsu.shu.edu.cn) | 上海大学期刊社 | Vue.js | 202.120.114.98 |
-| 200 | [www.puzzle.shu.edu.cn](https://www.puzzle.shu.edu.cn) | 上海大学期刊网 | - | 202.120.114.98 |
 | 200 | [www.shu.edu.cn](https://www.shu.edu.cn) | 上海大学 | - | 202.120.114.98 |
-| 200 | [www.sz.shu.edu.cn](http://www.sz.shu.edu.cn) | 访问受限 | - | 202.120.117.70 |
+| 200 | [www.sz.shu.edu.cn](https://www.sz.shu.edu.cn) | 访问受限 | - | 202.120.117.70 |
 | 200 | [www.xk.shu.edu.cn](https://www.xk.shu.edu.cn) | 上海大学教务处选课网站 | - | 202.120.114.98 |
 | 200 | [xdh.shu.edu.cn](https://xdh.shu.edu.cn) | 上海大学董事会 | Vue.js | 202.120.114.98 |
 | 200 | [xgb.shu.edu.cn](https://xgb.shu.edu.cn) | 上海大学党委本科生研究生工作部本科生处 | - | 202.120.114.98 |
@@ -140,7 +142,7 @@
 | 200 | [xxgk.shu.edu.cn](https://xxgk.shu.edu.cn) | 上海大学信息公开网 | Vue.js | 202.120.114.98 |
 | 200 | [xyy.shu.edu.cn](https://xyy.shu.edu.cn) | 上海大学校医院 | - | 202.120.114.98 |
 | 200 | [yingxin.shu.edu.cn](https://yingxin.shu.edu.cn) | 上海大学迎新网站 | - | 202.120.114.98 |
-| 200 | 🔒 [yjs.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJ6cUZxODQwZXEybnJxRkM0dzAyWUY4NkMyNjRWNnIyMCIsImNsaWVudE5hbWUiOiLnoJTnqbbnlJ_ns7vnu58iLCJzY29wZSI6IiIsInJlZGlyZWN0VXJpIjoiaHR0cHM6Ly95anMuc2h1LmVkdS5jbi9nc2FwcC9zeXMveWpzcnpmd2FwcC9vYXV0aF9zaHUvY2FsbGJhY2svYjJhNmQzMzE3ZDEzNGI0ZTlkMThhODQyMmNhOTRkOTQuZG8iLCJzdGF0ZSI6ImIyYTZkMzMxN2QxMzRiNGU5ZDE4YTg0MjJjYTk0ZDk0In0=) | 上海大学统一身份认证 | nginx | 202.120.114.163 |
+| 200 | 🔒 [yjs.shu.edu.cn](https://newsso.shu.edu.cn/oauth2/login/eyJyZXNwb25zZVR5cGUiOiJjb2RlIiwiY2xpZW50SWQiOiJ6cUZxODQwZXEybnJxRkM0dzAyWUY4NkMyNjRWNnIyMCIsImNsaWVudE5hbWUiOiLnoJTnqbbnlJ_ns7vnu58iLCJzY29wZSI6IiIsInJlZGlyZWN0VXJpIjoiaHR0cHM6Ly95anMuc2h1LmVkdS5jbi9nc2FwcC9zeXMveWpzcnpmd2FwcC9vYXV0aF9zaHUvY2FsbGJhY2svNGE5YTEwNTNkYzVkNDk4MTkwYzU3MzQ5NGY0ZTRiZGEuZG8iLCJzdGF0ZSI6IjRhOWExMDUzZGM1ZDQ5ODE5MGM1NzM0OTRmNGU0YmRhIn0=) | 上海大学统一身份认证 | nginx | 202.120.114.163 |
 | 200 | [yjszs.shu.edu.cn](https://yjszs.shu.edu.cn) | 上海大学研究生招生网 | - | 202.120.114.98 |
 | 200 | [youth.shu.edu.cn](https://youth.shu.edu.cn) | 共青团上海大学委员 | - | 202.120.114.98 |
 | 200 | [zcb.shu.edu.cn](https://zcb.shu.edu.cn) | 上海大学房屋资产管理处 | Vue.js | 202.120.114.98 |
@@ -149,19 +151,19 @@
 | 200 | [zybl.shu.edu.cn](https://zybl.shu.edu.cn) | 上海大学本科招生专业博览网 | - | 202.120.114.98 |
 | 200 | [zzb.shu.edu.cn](https://zzb.shu.edu.cn) | 上海大学党委组织部（党校） | - | 202.120.114.98 |
 | 200 | [adri.shu.edu.cn](https://adri.shu.edu.cn) | Asian Demographic Research Institute | - | 202.120.114.98 |
+| 200 | [atrust.shu.edu.cn](https://atrust.shu.edu.cn/portal/) | Loading... | - | 202.120.127.54 |
 | 200 | 🔒 [idp.shu.edu.cn](https://idp.shu.edu.cn) | Welcome to CentOS | nginx | 202.120.127.240 |
-| 400 | [kb.shu.edu.cn](https://kb.shu.edu.cn) | 400 | - | 45.113.20.100 |
+| 400 | [kb.shu.edu.cn](https://kb.shu.edu.cn) | 400 | - | 45.113.20.97 |
 | 200 | [netsec.shu.edu.cn](https://netsec.shu.edu.cn) | Ant Design Pro | nginx | 202.120.117.169 |
-| 400 | [notice.shu.edu.cn](http://notice.shu.edu.cn) | 400 | - | 45.113.20.98 |
 | 200 | [pay.shu.edu.cn](https://pay.shu.edu.cn) | У԰֧ƽ̨ | - | 202.120.117.112 |
 | 404 | [webvpn2.shu.edu.cn](https://webvpn2.shu.edu.cn) | The website is temporarily unavailable | - | 202.120.117.104 |
+| 404 | [2022cms.shu.edu.cn](https://2022cms.shu.edu.cn) | HTTP状态 404 - 未找到 | - | 202.120.114.98 |
+| 200 | [2022rmt.shu.edu.cn](https://2022rmt.shu.edu.cn) | - | - | 202.120.114.98 |
 | 403 | [acca.shu.edu.cn](https://acca.shu.edu.cn) | 403 Forbidden | - | 202.120.114.98 |
 | 404 | [aec.shu.edu.cn](https://aec.shu.edu.cn) | 404错误提示 | - | 202.120.114.98 |
 | 418 | [analysis.shu.edu.cn](https://analysis.shu.edu.cn) | - | - | 202.120.114.141 |
-| 200 | [api.apply.shu.edu.cn](https://api.apply.shu.edu.cn) | - | nginx | 202.120.116.107 |
 | 200 | [apply.shu.edu.cn](https://apply.shu.edu.cn) | - | nginx | 202.120.116.107 |
-| 200 | [bks.shu.edu.cn](http://bks.shu.edu.cn) | - | ASP.NET, Microsoft-IIS | 202.120.116.240 |
-| 200 | [brigs.shu.edu.cn](https://brigs.shu.edu.cn) | - | nginx | 202.120.117.227 |
+| 200 | [bks.shu.edu.cn](https://bks.shu.edu.cn) | - | ASP.NET, Microsoft-IIS | 202.120.116.240 |
 | 403 | [cia.shu.edu.cn](https://cia.shu.edu.cn) | 403 Forbidden | - | 202.120.114.98 |
 | 403 | [conf2021.shu.edu.cn](https://conf2021.shu.edu.cn) | 403 Forbidden | - | 202.120.114.98 |
 | 200 | [dd.cc.shu.edu.cn](https://dd.cc.shu.edu.cn/jy-application-supervision-ui-ne/) | - | - | 202.120.119.230 |
@@ -173,9 +175,8 @@
 | 200 | [labsafe.shu.edu.cn](https://labsafe.shu.edu.cn) | - | nginx | 202.120.116.60 |
 | 403 | [libold.shu.edu.cn](https://libold.shu.edu.cn) | 403 Forbidden | - | 202.120.114.98 |
 | 200 | [lixiao.shu.edu.cn](https://lixiao.shu.edu.cn) | - | Microsoft-IIS | 202.120.117.246 |
-| 200 | [mam.shu.edu.cn](https://mam.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [nature.shu.edu.cn](https://nature.shu.edu.cn/) | - | nginx | 202.120.117.227 |
 | 403 | [netsecproxy.shu.edu.cn](https://netsecproxy.shu.edu.cn) | 403 Forbidden | nginx | 202.120.117.169 |
+| 400 | [notice.shu.edu.cn](https://notice.shu.edu.cn) | - | - | 45.113.20.92 |
 | 404 | [oa.shu.edu.cn](https://oa.shu.edu.cn) | 404 Not Found | cmproxy | 202.120.126.66 |
 | 404 | [pop.shu.edu.cn](https://pop.shu.edu.cn) | 404 Not Found | cmproxy | 202.120.126.66 |
 | 404 | [pop3.shu.edu.cn](https://pop3.shu.edu.cn) | 404 Not Found | cmproxy | 202.120.126.66 |
@@ -186,23 +187,11 @@
 | 200 | [vpn2.shu.edu.cn](https://vpn2.shu.edu.cn) | - | Server | 202.120.127.60 |
 | 200 | [vrm.cc.shu.edu.cn](https://vod.cc.shu.edu.cn/jy-application-resourcemanage-ui/) | - | nginx | 202.120.119.230 |
 | 404 | [web-test.shu.edu.cn](https://web-test.shu.edu.cn) | 404 Not Found | - | 202.120.114.98 |
-| 404 | [webtest1.shu.edu.cn](http://webtest1.shu.edu.cn) | 404 Not Found | - | 202.120.114.98 |
-| 200 | [www.aim.shu.edu.cn](https://www.aim.shu.edu.cn) | - | nginx | 202.120.117.227 |
+| 404 | [webtest1.shu.edu.cn](https://webtest1.shu.edu.cn) | 404 Not Found | - | 202.120.114.98 |
 | 200 | [www.amm.shu.edu.cn](https://www.amm.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.camc.shu.edu.cn](https://www.camc.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.cjs.shu.edu.cn](https://www.cjs.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.eer.shu.edu.cn](https://www.eer.shu.edu.cn/) | - | nginx | 202.120.117.227 |
 | 500 | [www.ivp.shu.edu.cn](https://www.ivp.shu.edu.cn) | - | nginx | 202.120.117.251 |
-| 200 | [www.jas.shu.edu.cn](https://www.jas.shu.edu.cn/) | - | nginx | 202.120.117.227 |
-| 200 | [www.jcs.shu.edu.cn](https://www.jcs.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.journal.shu.edu.cn](https://www.journal.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.jsus.shu.edu.cn](https://www.jsus.shu.edu.cn) | - | nginx | 202.120.117.227 |
 | 403 | [www.jwc.shu.edu.cn](https://www.jwc.shu.edu.cn) | 403 Forbidden | - | 202.120.114.98 |
 | 500 | [www.math.shu.edu.cn](https://www.math.shu.edu.cn) | - | nginx | 202.120.117.251 |
-| 404 | [www.mishu.shu.edu.cn](https://www.mishu.shu.edu.cn) | 404 Not Found | nginx | 202.120.117.227 |
-| 200 | [www.nature.shu.edu.cn](https://www.nature.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.ort.shu.edu.cn](https://www.ort.shu.edu.cn) | - | nginx | 202.120.117.227 |
-| 200 | [www.society.shu.edu.cn](https://www.society.shu.edu.cn/) | - | nginx | 202.120.117.227 |
 | 500 | [www.xubin.shu.edu.cn](https://www.xubin.shu.edu.cn) | - | nginx | 202.120.117.251 |
 
 **IP段推断分析**
@@ -214,6 +203,7 @@
 
 发现的 C 段 ( /24 ):
 - `45.113.20.0/24`
+- `140.210.69.0/24`
 - `140.210.72.0/24`
 - `202.120.114.0/24`
 - `202.120.115.0/24`
